@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Windowseat",
+  "version": "0.1.0",
+  "identifier": "local.windowseat.desktop",
+  "build": { "frontendDist": "../frontend" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "title": "Windowseat", "width": 320, "height": 220, "resizable": false, "decorations": false, "alwaysOnTop": true }],
+    "security": { "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost; style-src 'self'; script-src 'self'; connect-src 'none'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" }
+  },
+  "bundle": { "active": false }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windowseat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="win" class="ws-win scene-rainy-dusk tone-dark">
+  <header class="topbar">
+    <span class="topbar-title" id="title"></span>
+    <div class="win-btns">
+      <button type="button" class="ico-btn shell-only" id="top" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5h4M7 2.5v4l-2.5 2.5h7L9 6.5v-4M8 9v4.5"/></svg></button>
+      <button type="button" class="ico-btn" id="mini" aria-pressed="false"><svg class="i-shrink" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3.5" width="11" height="9" rx="1"/><rect x="7.5" y="8" width="5" height="3.5" rx=".5"/></svg><svg class="i-grow" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3.5" width="11" height="9" rx="1"/><path d="M6 10.5l4-4M7 6.5h3v3"/></svg></button>
+      <span class="opacity-wrap shell-only" id="opacity-wrap">
+        <input type="range" id="opacity" min="30" max="100" value="100">
+        <button type="button" class="ico-btn" id="opacity-btn" aria-expanded="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11a5.5 5.5 0 0 0 0-11z" class="fill"/></svg></button>
+      </span>
+      <button type="button" class="ico-btn shell-only" id="close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    </div>
+  </header>
+
+  <section class="hud">
+    <div class="clock-wrap">
+      <div class="clock-row">
+        <output class="clock" id="clock">25:00</output>
+        <button type="button" class="mode-pill" id="mode"></button>
+      </div>
+      <small class="meta" id="meta"></small>
+    </div>
+    <div class="hud-actions">
+      <button type="button" class="pill-btn" id="timer"></button>
+      <button type="button" class="round-btn" id="reset" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8a4.5 4.5 0 1 0 1.4-3.3M3.5 2.5v2.5H6"/></svg></button>
+      <button type="button" class="round-btn sound-btn" id="sound" aria-pressed="false"><svg class="i-on" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 11.5V3.5l6-1.5v8"/><circle cx="4.5" cy="11.5" r="1.6"/><circle cx="10.5" cy="10" r="1.6"/></svg><svg class="i-off" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 11.5V3.5l6-1.5v8"/><circle cx="4.5" cy="11.5" r="1.6"/><circle cx="10.5" cy="10" r="1.6"/><path d="M2.5 2.5l11 11"/></svg></button>
+    </div>
+  </section>
+
+  <div class="sill-layer" id="sill" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="drawer" id="drawer" hidden>
+    <div class="drawer-head"><span id="drawer-title"></span><button type="button" class="drawer-x" id="drawer-x"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg></button></div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </section>
+
+  <nav class="dock" id="dock">
+    <div class="dock-tabs">
+      <button type="button" class="dock-tab" data-tab="todo" aria-pressed="false"></button>
+      <button type="button" class="dock-tab" data-tab="sound" aria-pressed="false"></button>
+      <button type="button" class="dock-tab" data-tab="sill" aria-pressed="false"></button>
+      <button type="button" class="dock-tab" data-tab="scene" aria-pressed="false"></button>
+    </div>
+    <button type="button" class="dock-tab lang" id="lang"></button>
+  </nav>
+</main>
+<script src="core.js"></script>
+<script src="i18n.js"></script>
+<script src="store.js"></script>
+<script src="audio.js"></script>
+<script src="shell.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
