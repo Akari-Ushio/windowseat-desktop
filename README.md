@@ -53,3 +53,9 @@ It produces the portable zip, its SHA256 file, and `THIRD-PARTY-NOTICES.txt` (ge
 ## License
 
 MIT — see [LICENSE](LICENSE). Third-party dependency licenses are listed in `THIRD-PARTY-NOTICES.txt` inside the release zip.
+
+---
+
+同系列：AI打工挣算力 · 全部工具见 <https://akari-ushio.github.io/ai-dagong/> · 演示视频见 B 站「AI打工挣算力」
+
+More tools from the same series: <https://akari-ushio.github.io/ai-dagong/> · demo videos on Bilibili 「AI打工挣算力」
