@@ -10,6 +10,8 @@ Get `windowseat-v0.1.0-win64.zip` from the [Releases page](https://github.com/Ak
 
 Also available on itch.io: https://desklight-lab.itch.io/windowseat-desktop
 
+Windowseat is free and complete without paying. If you want to support us and paying in USD on itch.io is awkward, you can chip in in CNY on [Afdian (爱发电)](https://afdian.com/a/desklightlab). Afdian is for support only; downloads stay here and on itch.io.
+
 SHA256 of `windowseat-v0.1.0-win64.zip`:
 
 ```
